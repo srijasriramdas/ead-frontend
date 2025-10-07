@@ -6,7 +6,7 @@ function App() {
     name: '', rollNo: '', gender: '', department: '', section: '', skills: []
   }); // [cite: 211]
   const [message, setMessage] = useState(null); // [cite: 213]
-  const API = process.env.REACT_APP_API_URL || 'http://localhost:4000'; // [cite: 214]
+  const API = process.env.REACT_APP_API_URL || 'https://ead-backend-tga7.onrender.com'; // [cite: 214]
 
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value }); // [cite: 219]
